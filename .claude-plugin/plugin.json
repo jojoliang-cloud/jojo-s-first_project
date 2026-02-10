@@ -1,0 +1,11 @@
+{
+  "name": "edu-assistant",
+  "version": "1.0.0",
+  "description": "教育社会学专属学习助理插件",
+  "skills": [
+    "skills/essay",
+    "skills/study",
+    "skills/paper",
+    "skills/polish_paper"
+  ]
+}
